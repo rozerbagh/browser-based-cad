@@ -27,6 +27,11 @@ Open http://localhost:5173.
 With no API key the app runs in **demo mode**: simple keyword rules pick the
 tool in place of an LLM, but the MCP calls are real.
 
+## Python version
+
+`backend-python/` is the same backend written with FastAPI. Its README explains how to
+run it and compares the two, file by file.
+
 ## Use Claude
 
 1. Copy `.env.example` to `.env`.
